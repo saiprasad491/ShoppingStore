@@ -1,0 +1,81 @@
+header{
+  background-color: black;
+  color:aliceblue;
+  padding:20px;
+  display: flex;
+  justify-content: space-between;
+}
+footer{
+  background-color: #000000;
+  color:#F6EFD2;
+  padding: 5px;
+  font-size: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 400;
+  display: flex;
+  justify-content: center;
+}
+#logo{
+  font-family: sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+}
+#searchbtn{
+  color:aliceblue;
+  background-color: tomato;
+}
+main{
+  display: flex;
+  justify-content: center;
+}
+#nav{
+  width:20vw;
+  background-color: #f6EFD2;
+  align-items: center;
+  justify-content: center;
+  height:100vh;
+}
+#nav button{
+  width:80%;
+  padding:10px;
+  background-color:#E43636;
+  color:#f6EFD2;
+  font-size: 24px;
+  margin:10px;
+}
+#content{
+  width:78vw;
+  background-color: #E2DD64;
+  display: flex;
+  padding: 10px;
+}
+
+.products{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.product{
+  border:#000000;
+  width:200px;
+  height:300px;
+  padding: 10px;
+  box-shadow: 2px 2px 5px #E43636;
+  margin: 10px;
+  background-color: aliceblue;
+  text-align: center;
+}
+.product button{
+  background-color: #E43636;
+  color: aliceblue;
+  padding: 5px;
+  font-size: 14px;
+}
+.product img{
+  height: 100px;
+}
+
+
+
+
+
